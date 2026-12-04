@@ -2,7 +2,7 @@
 
 一页看全网热点：微博热搜、知乎热榜、B站热门、百度热搜、抖音热榜，自动聚合，每小时更新。
 
-> 🕐 最近更新：2026-12-04 23:25（北京时间） · 本期共收录 **100** 条 · 数据来源：微博热搜、知乎热榜、B站热门、百度热搜、抖音热榜
+> 🕐 最近更新：2026-12-05 02:20（北京时间） · 本期共收录 **100** 条 · 数据来源：微博热搜、知乎热榜、B站热门、百度热搜、抖音热榜
 
 🌐 网页版（手机上看更方便）：https://yztutu.github.io/today-hot/
 
@@ -10,126 +10,126 @@
 
 | 名次 | 标题 | 热度 |
 | --- | --- | --- |
-| 1 | [小林制药毒保健品已致数百人死亡](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23) | 121.6 万 |
-| 2 | [青稚安慰suk](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%AE%89%E6%85%B0suk%23) | 88.1 万 |
-| 3 | [探访海南热带雨林国家公园](https://s.weibo.com/weibo?q=%23%E6%8E%A2%E8%AE%BF%E6%B5%B7%E5%8D%97%E7%83%AD%E5%B8%A6%E9%9B%A8%E6%9E%97%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%23) | 66.5 万 |
-| 4 | [美议员威胁黄仁勋这只是开始](https://s.weibo.com/weibo?q=%23%E7%BE%8E%E8%AE%AE%E5%91%98%E5%A8%81%E8%83%81%E9%BB%84%E4%BB%81%E5%8B%8B%E8%BF%99%E5%8F%AA%E6%98%AF%E5%BC%80%E5%A7%8B%23) | 55.0 万 |
-| 5 | [小林制药收到430件死亡相关通报](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%94%B6%E5%88%B0430%E4%BB%B6%E6%AD%BB%E4%BA%A1%E7%9B%B8%E5%85%B3%E9%80%9A%E6%8A%A5%23) | 38.0 万 |
-| 6 | [suk说白小纯青稚让PEL吃上大蛋糕了](https://s.weibo.com/weibo?q=%23suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%AE%A9PEL%E5%90%83%E4%B8%8A%E5%A4%A7%E8%9B%8B%E7%B3%95%E4%BA%86%23) | 37.7 万 |
-| 7 | [迪奥二零二七秋季秀](https://s.weibo.com/weibo?q=%23%E8%BF%AA%E5%A5%A5%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E7%A7%8B%E5%AD%A3%E7%A7%80%23) | 34.8 万 |
-| 8 | [发明这样吃苹果的简直天才](https://s.weibo.com/weibo?q=%23%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D%23) | 31.6 万 |
-| 9 | [非农](https://s.weibo.com/weibo?q=%23%E9%9D%9E%E5%86%9C%23) | 31.5 万 |
-| 10 | [5部破万剧豆瓣分差1.8](https://s.weibo.com/weibo?q=%235%E9%83%A8%E7%A0%B4%E4%B8%87%E5%89%A7%E8%B1%86%E7%93%A3%E5%88%86%E5%B7%AE1.8%23) | 31.5 万 |
-| 11 | [尖叫之夜第一个出图的明星](https://s.weibo.com/weibo?q=%23%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%AC%AC%E4%B8%80%E4%B8%AA%E5%87%BA%E5%9B%BE%E7%9A%84%E6%98%8E%E6%98%9F%23) | 31.5 万 |
-| 12 | [张佳宁高龄产妇](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23) | 31.4 万 |
-| 13 | [曝后会友期制片人被领导骂了](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%88%B6%E7%89%87%E4%BA%BA%E8%A2%AB%E9%A2%86%E5%AF%BC%E9%AA%82%E4%BA%86%23) | 31.4 万 |
-| 14 | [妻子转卖亡夫4盒止痛药获刑6个月](https://s.weibo.com/weibo?q=%23%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88%23) | 31.4 万 |
-| 15 | [肖战给孙燕姿演唱会送花篮](https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%BB%99%E5%AD%99%E7%87%95%E5%A7%BF%E6%BC%94%E5%94%B1%E4%BC%9A%E9%80%81%E8%8A%B1%E7%AF%AE%23) | 31.4 万 |
-| 16 | [张艺凡腿长到用膝盖当枕头](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%89%BA%E5%87%A1%E8%85%BF%E9%95%BF%E5%88%B0%E7%94%A8%E8%86%9D%E7%9B%96%E5%BD%93%E6%9E%95%E5%A4%B4%23) | 29.2 万 |
-| 17 | [加油加满和加200元有什么区别](https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E5%8A%A0%E6%BB%A1%E5%92%8C%E5%8A%A0200%E5%85%83%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%23) | 26.5 万 |
-| 18 | [白鹿鞋穿反了](https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E9%9E%8B%E7%A9%BF%E5%8F%8D%E4%BA%86%23) | 26.1 万 |
-| 19 | [陈赫创办的贤合庄已成老赖](https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%88%9B%E5%8A%9E%E7%9A%84%E8%B4%A4%E5%90%88%E5%BA%84%E5%B7%B2%E6%88%90%E8%80%81%E8%B5%96%23) | 23.9 万 |
-| 20 | [马斯克又强推大家去中国看看](https://s.weibo.com/weibo?q=%23%E9%A9%AC%E6%96%AF%E5%85%8B%E5%8F%88%E5%BC%BA%E6%8E%A8%E5%A4%A7%E5%AE%B6%E5%8E%BB%E4%B8%AD%E5%9B%BD%E7%9C%8B%E7%9C%8B%23) | 21.2 万 |
+| 1 | [小林制药毒保健品已致数百人死亡](https://s.weibo.com/weibo?q=%23%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1%23) | 20.7 万 |
+| 2 | [发明这样吃苹果的简直天才](https://s.weibo.com/weibo?q=%23%E5%8F%91%E6%98%8E%E8%BF%99%E6%A0%B7%E5%90%83%E8%8B%B9%E6%9E%9C%E7%9A%84%E7%AE%80%E7%9B%B4%E5%A4%A9%E6%89%8D%23) | 20.5 万 |
+| 3 | [智慧物流助力快递业驶上发展快车道](https://s.weibo.com/weibo?q=%23%E6%99%BA%E6%85%A7%E7%89%A9%E6%B5%81%E5%8A%A9%E5%8A%9B%E5%BF%AB%E9%80%92%E4%B8%9A%E9%A9%B6%E4%B8%8A%E5%8F%91%E5%B1%95%E5%BF%AB%E8%BD%A6%E9%81%93%23) | 20.3 万 |
+| 4 | [千问和许飞就这样拿下大芒果](https://s.weibo.com/weibo?q=%23%E5%8D%83%E9%97%AE%E5%92%8C%E8%AE%B8%E9%A3%9E%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%8B%BF%E4%B8%8B%E5%A4%A7%E8%8A%92%E6%9E%9C%23) | 20.3 万 |
+| 5 | [唐嫣新剧一个月房贷还八万](https://s.weibo.com/weibo?q=%23%E5%94%90%E5%AB%A3%E6%96%B0%E5%89%A7%E4%B8%80%E4%B8%AA%E6%9C%88%E6%88%BF%E8%B4%B7%E8%BF%98%E5%85%AB%E4%B8%87%23) | 20.3 万 |
+| 6 | [网友找芒果tv退会员费](https://s.weibo.com/weibo?q=%23%E7%BD%91%E5%8F%8B%E6%89%BE%E8%8A%92%E6%9E%9Ctv%E9%80%80%E4%BC%9A%E5%91%98%E8%B4%B9%23) | 20.3 万 |
+| 7 | [suk说白小纯青稚让PEL吃上大蛋糕了](https://s.weibo.com/weibo?q=%23suk%E8%AF%B4%E7%99%BD%E5%B0%8F%E7%BA%AF%E9%9D%92%E7%A8%9A%E8%AE%A9PEL%E5%90%83%E4%B8%8A%E5%A4%A7%E8%9B%8B%E7%B3%95%E4%BA%86%23) | 20.1 万 |
+| 8 | [张佳宁高龄产妇](https://s.weibo.com/weibo?q=%23%E5%BC%A0%E4%BD%B3%E5%AE%81%E9%AB%98%E9%BE%84%E4%BA%A7%E5%A6%87%23) | 20.1 万 |
+| 9 | [短池游泳世锦赛](https://s.weibo.com/weibo?q=%23%E7%9F%AD%E6%B1%A0%E6%B8%B8%E6%B3%B3%E4%B8%96%E9%94%A6%E8%B5%9B%23) | 19.4 万 |
+| 10 | [加油加满和加200元有什么区别](https://s.weibo.com/weibo?q=%23%E5%8A%A0%E6%B2%B9%E5%8A%A0%E6%BB%A1%E5%92%8C%E5%8A%A0200%E5%85%83%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%23) | 18.7 万 |
+| 11 | [一诺回应休息](https://s.weibo.com/weibo?q=%23%E4%B8%80%E8%AF%BA%E5%9B%9E%E5%BA%94%E4%BC%91%E6%81%AF%23) | 17.3 万 |
+| 12 | [曝后会友期制片人被领导骂了](https://s.weibo.com/weibo?q=%23%E6%9B%9D%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%88%B6%E7%89%87%E4%BA%BA%E8%A2%AB%E9%A2%86%E5%AF%BC%E9%AA%82%E4%BA%86%23) | 16.0 万 |
+| 13 | [杨洋陈都灵以后咋剧宣](https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E9%99%88%E9%83%BD%E7%81%B5%E4%BB%A5%E5%90%8E%E5%92%8B%E5%89%A7%E5%AE%A3%23) | 15.2 万 |
+| 14 | [李马克谈退出NCT原因](https://s.weibo.com/weibo?q=%23%E6%9D%8E%E9%A9%AC%E5%85%8B%E8%B0%88%E9%80%80%E5%87%BANCT%E5%8E%9F%E5%9B%A0%23) | 13.8 万 |
+| 15 | [肖战喜欢孙燕姿整整21年](https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E5%96%9C%E6%AC%A2%E5%AD%99%E7%87%95%E5%A7%BF%E6%95%B4%E6%95%B421%E5%B9%B4%23) | 13.7 万 |
+| 16 | [妻子转卖亡夫4盒止痛药获刑6个月](https://s.weibo.com/weibo?q=%23%E5%A6%BB%E5%AD%90%E8%BD%AC%E5%8D%96%E4%BA%A1%E5%A4%AB4%E7%9B%92%E6%AD%A2%E7%97%9B%E8%8D%AF%E8%8E%B7%E5%88%916%E4%B8%AA%E6%9C%88%23) | 13.3 万 |
+| 17 | [suk回应直播](https://s.weibo.com/weibo?q=%23suk%E5%9B%9E%E5%BA%94%E7%9B%B4%E6%92%AD%23) | 13.0 万 |
+| 18 | [青稚安慰suk](https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E5%AE%89%E6%85%B0suk%23) | 10.2 万 |
+| 19 | [陈赫创办的贤合庄已成老赖](https://s.weibo.com/weibo?q=%23%E9%99%88%E8%B5%AB%E5%88%9B%E5%8A%9E%E7%9A%84%E8%B4%A4%E5%90%88%E5%BA%84%E5%B7%B2%E6%88%90%E8%80%81%E8%B5%96%23) | 10.0 万 |
+| 20 | [丈夫质疑借呗5万额度](https://s.weibo.com/weibo?q=%23%E4%B8%88%E5%A4%AB%E8%B4%A8%E7%96%91%E5%80%9F%E5%91%975%E4%B8%87%E9%A2%9D%E5%BA%A6%23) | 10.0 万 |
 
 ## 💡 知乎热榜
 
 | 名次 | 标题 | 热度 |
 | --- | --- | --- |
-| 1 | [如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？](https://www.zhihu.com/question/2112081389369806955) | 575 万 热度 |
-| 2 | [金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？](https://www.zhihu.com/question/2111901218402591505) | 243 万 热度 |
-| 3 | [大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？](https://www.zhihu.com/question/2111215123067048395) | 218 万 热度 |
-| 4 | [俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？](https://www.zhihu.com/question/2112217130133409806) | 215 万 热度 |
-| 5 | [山西一饭店「天价包子」单个售价 198 元，老板称有东阿驴肉、泰州蟹黄等顶级食材，撑得起这个定价吗？](https://www.zhihu.com/question/2111483068796105152) | 178 万 热度 |
-| 6 | [博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？](https://www.zhihu.com/question/2111546754600657359) | 141 万 热度 |
-| 7 | [在目前手机横行的时代，出门旅游带单反相机，并挂一个70-200这样的粗大镜头，是否显得可笑呢？](https://www.zhihu.com/question/2109048497232146751) | 132 万 热度 |
-| 8 | [金正恩结束访华乘专列离开天津，此次访华对朝鲜有哪些重要意义？](https://www.zhihu.com/question/2112118375400988763) | 127 万 热度 |
-| 9 | [为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？](https://www.zhihu.com/question/2000248993305892299) | 122 万 热度 |
-| 10 | [国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？](https://www.zhihu.com/question/2112140130655942400) | 116 万 热度 |
-| 11 | [网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？](https://www.zhihu.com/question/2111761832654528664) | 98 万 热度 |
-| 12 | [BLG 官宣 S16 冠军 AD 选手 Viper 正式离队，这一变动有哪些值得关注的信息？](https://www.zhihu.com/question/2111965838223975223) | 89 万 热度 |
-| 13 | [VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？](https://www.zhihu.com/question/2111882333594968803) | 88 万 热度 |
-| 14 | [为什么无花果这么难种啊？](https://www.zhihu.com/question/1949246163225143209) | 78 万 热度 |
-| 15 | [如何评价2026年12月米哈游《原神》7.3版本前瞻直播【她所眷爱的世界】？](https://www.zhihu.com/question/2111949686353424731) | 75 万 热度 |
-| 16 | [如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？](https://www.zhihu.com/question/2111844258558890741) | 68 万 热度 |
-| 17 | [除了常见粮食作物外，还有哪些植物淀粉含量比较高？](https://www.zhihu.com/question/66975852) | 67 万 热度 |
-| 18 | [那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？](https://www.zhihu.com/question/2111932605226678001) | 67 万 热度 |
-| 19 | [含“黄”字的古诗词有哪些？](https://www.zhihu.com/question/2112071972855337540) | 67 万 热度 |
-| 20 | [人如何在密集负反馈的环境下始终保持清醒头脑？](https://www.zhihu.com/question/2108870228927170381) | 66 万 热度 |
+| 1 | [俄罗斯一处核中心发生「严重意外」，造成 5 名工作人员死亡，具体情况如何？](https://www.zhihu.com/question/2112217130133409806) | 540 万 热度 |
+| 2 | [大衣怎么就突然卖不动了，你认为人们不买大衣的原因是什么？](https://www.zhihu.com/question/2111215123067048395) | 285 万 热度 |
+| 3 | [如何评价巴菲特的婚姻生活？](https://www.zhihu.com/question/59392396) | 247 万 热度 |
+| 4 | [金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？](https://www.zhihu.com/question/2111901218402591505) | 231 万 热度 |
+| 5 | [山西一饭店「天价包子」单个售价 198 元，老板称有东阿驴肉、泰州蟹黄等顶级食材，撑得起这个定价吗？](https://www.zhihu.com/question/2111483068796105152) | 228 万 热度 |
+| 6 | [国产抗日 FPS《烽火十四》发布全新实机演示，去掉后退键的设计有意思吗？](https://www.zhihu.com/question/2112140130655942400) | 225 万 热度 |
+| 7 | [在目前手机横行的时代，出门旅游带单反相机，并挂一个70-200这样的粗大镜头，是否显得可笑呢？](https://www.zhihu.com/question/2109048497232146751) | 178 万 热度 |
+| 8 | [金正恩结束访华乘专列离开天津，此次访华对朝鲜有哪些重要意义？](https://www.zhihu.com/question/2112118375400988763) | 155 万 热度 |
+| 9 | [如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？](https://www.zhihu.com/question/2112081389369806955) | 132 万 热度 |
+| 10 | [如何评价原神7.3版本前瞻特别节目（看完后）？](https://www.zhihu.com/question/2112288864341696836) | 126 万 热度 |
+| 11 | [《后会友期》中嘉宾买齐火锅食材，晚餐却全员吃盒饭，第二天才吃上火锅，中间发生了啥？具体是咋回事？](https://www.zhihu.com/question/2108282758170679188) | 114 万 热度 |
+| 12 | [《后会友期》中厉娜称患强直风湿被建议调理心态，许飞称无不适被诊为太要强感受不到疼，如何从医学角度理解？](https://www.zhihu.com/question/2111871255888652205) | 113 万 热度 |
+| 13 | [VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？](https://www.zhihu.com/question/2111882333594968803) | 106 万 热度 |
+| 14 | [网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回事？](https://www.zhihu.com/question/2111761832654528664) | 104 万 热度 |
+| 15 | [为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？](https://www.zhihu.com/question/2000248993305892299) | 102 万 热度 |
+| 16 | [BLG 官宣 S16 冠军 AD 选手 Viper 正式离队，这一变动有哪些值得关注的信息？](https://www.zhihu.com/question/2111965838223975223) | 102 万 热度 |
+| 17 | [除了常见粮食作物外，还有哪些植物淀粉含量比较高？](https://www.zhihu.com/question/66975852) | 96 万 热度 |
+| 18 | [那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？](https://www.zhihu.com/question/2111932605226678001) | 94 万 热度 |
+| 19 | [如何看待『中国光学工程学会』用「修仙」讲解物理爆火后，官方却突然叫停该项目？](https://www.zhihu.com/question/2112144233972999685) | 91 万 热度 |
+| 20 | [我在体制内单位工作了十年，连续多次评为优秀获得嘉奖，前段时间单位提拔干部，我没获机会很失落应怎么办？](https://www.zhihu.com/question/2106350314852967317) | 81 万 热度 |
 
 ## 📺 B站热门
 
 | 名次 | 标题 | 热度 |
 | --- | --- | --- |
-| 1 | [觉醒了前世记忆](https://www.bilibili.com/video/BV1hJ1vzjEs9) | 201.4 万 播放 |
-| 2 | [用抽纸盒做的遥控船，把自己逗乐了](https://www.bilibili.com/video/BV1GEkrz8EJo) | 174.5 万 播放 |
-| 3 | [“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】](https://www.bilibili.com/video/BV1EJ1ez4E5G) | 156.5 万 播放 |
-| 4 | [【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】](https://www.bilibili.com/video/BV1zukCz5EBX) | 315.8 万 播放 |
-| 5 | [【虎纹章鱼】哈基米音乐官方实录来啦！！](https://www.bilibili.com/video/BV1mVkyz8EvQ) | 68.2 万 播放 |
-| 6 | [【105分钟/MC大电影】在一个区块生存3000天后，它变成了....](https://www.bilibili.com/video/BV1XTk2zGEL3) | 63.0 万 播放 |
-| 7 | [《重返未来：1999》「众声漫游夜」官方录播](https://www.bilibili.com/video/BV1Lo1DzKEci) | 60.8 万 播放 |
-| 8 | [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](https://www.bilibili.com/video/BV1gYkpzME33) | 8.9 万 播放 |
-| 9 | [【三国杀】魔曹植武将PV：何虑人世难知我，霄归再作白马篇！](https://www.bilibili.com/video/BV1Up1vzVExp) | 132.3 万 播放 |
-| 10 | [【去你的岛】我们总会和好的](https://www.bilibili.com/video/BV18R1YzCEjA) | 40.1 万 播放 |
-| 11 | [【婚礼TV】不是！你真的懂结婚吗？？？](https://www.bilibili.com/video/BV1nbkWzfEZ9) | 46.1 万 播放 |
-| 12 | [黑夜版100人躲猫猫！奖金10万元！](https://www.bilibili.com/video/BV1UikpzNEa7) | 35.6 万 播放 |
-| 13 | [挑战那些年我们拍过的写真，还记得当年这些风格吗？](https://www.bilibili.com/video/BV1AikzzgE7J) | 203.8 万 播放 |
-| 14 | [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) | 164.1 万 播放 |
-| 15 | [全球怎么同时陷入国债危机了？](https://www.bilibili.com/video/BV1SVkHzwEPF) | 33.9 万 播放 |
-| 16 | [一年一次，墨西哥人为什么在墓地过节？](https://www.bilibili.com/video/BV1bLkWzBEx3) | 35.8 万 播放 |
-| 17 | [异人之下游戏 ｜ 联动PV ｜ 中式异能宇宙](https://www.bilibili.com/video/BV1pykCznEB7) | 163.5 万 播放 |
-| 18 | [谁能绷住！居然有人在银座唱《渣男之歌》真穿浴袍](https://www.bilibili.com/video/BV1XFkkzhEaq) | 76.0 万 播放 |
-| 19 | [《底层代码の冲突》](https://www.bilibili.com/video/BV1rdkBzqEB9) | 318.9 万 播放 |
-| 20 | [开兰博基尼绕地球一周，成功完成车送你](https://www.bilibili.com/video/BV1bV1kzeEaF) | 110.3 万 播放 |
+| 1 | [《原神》7.3版本PV：「她所眷爱的世界」](https://www.bilibili.com/video/BV1eTkxzQEo7) | 190.5 万 播放 |
+| 2 | [《原神》7.3版本「她所眷爱的世界」前瞻特别节目](https://www.bilibili.com/video/BV1X4kpz3EHV) | 78.9 万 播放 |
+| 3 | [用抽纸盒做的遥控船，把自己逗乐了](https://www.bilibili.com/video/BV1GEkrz8EJo) | 242.4 万 播放 |
+| 4 | [【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】](https://www.bilibili.com/video/BV1zukCz5EBX) | 334.5 万 播放 |
+| 5 | [【虎纹章鱼】哈基米音乐官方实录来啦！！](https://www.bilibili.com/video/BV1mVkyz8EvQ) | 93.8 万 播放 |
+| 6 | [“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】](https://www.bilibili.com/video/BV1EJ1ez4E5G) | 186.6 万 播放 |
+| 7 | [【105分钟/MC大电影】在一个区块生存3000天后，它变成了....](https://www.bilibili.com/video/BV1XTk2zGEL3) | 77.4 万 播放 |
+| 8 | [觉醒了前世记忆](https://www.bilibili.com/video/BV1hJ1vzjEs9) | 230.8 万 播放 |
+| 9 | [【婚礼TV】不是！你真的懂结婚吗？？？](https://www.bilibili.com/video/BV1nbkWzfEZ9) | 61.8 万 播放 |
+| 10 | [自制蛋壳脆皮捏捏不用蹲后续版！鸡蛋鹅蛋鹌鹑蛋超级解压#手工 #脆皮捏捏 #声控 #解压](https://www.bilibili.com/video/BV1utkrzWEgk) | 84.3 万 播放 |
+| 11 | [《神界》狱告](https://www.bilibili.com/video/BV1zcktzeED2) | 13.5 万 播放 |
+| 12 | [黑夜版100人躲猫猫！奖金10万元！](https://www.bilibili.com/video/BV1UikpzNEa7) | 47.1 万 播放 |
+| 13 | [和2个1000万粉的闺蜜！玩厨房默契挑战，结果…](https://www.bilibili.com/video/BV1hukWzkEew) | 25.5 万 播放 |
+| 14 | [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) | 172.5 万 播放 |
+| 15 | [瑞幸咖啡 × 原神联动PV — 「茶会启幕，有幸同路」](https://www.bilibili.com/video/BV1bLkWzBExi) | 53.5 万 播放 |
+| 16 | [全球怎么同时陷入国债危机了？](https://www.bilibili.com/video/BV1SVkHzwEPF) | 44.1 万 播放 |
+| 17 | [谁能绷住！居然有人在银座唱《渣男之歌》真穿浴袍](https://www.bilibili.com/video/BV1XFkkzhEaq) | 87.8 万 播放 |
+| 18 | [挑战那些年我们拍过的写真，还记得当年这些风格吗？](https://www.bilibili.com/video/BV1AikzzgE7J) | 225.3 万 播放 |
+| 19 | [在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】](https://www.bilibili.com/video/BV1gYkpzME33) | 11.3 万 播放 |
+| 20 | [给大家看点花絮吧](https://www.bilibili.com/video/BV1qdkpzHEyo) | 35.6 万 播放 |
 
 ## 🔍 百度热搜
 
 | 名次 | 标题 | 热度 |
 | --- | --- | --- |
 | 1 | [山不再高 路不再长](https://www.baidu.com/s?wd=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF) | 790.4 万 |
-| 2 | [伊图里河一两万买房 年轻人来了又走](https://www.baidu.com/s?wd=%E4%BC%8A%E5%9B%BE%E9%87%8C%E6%B2%B3%E4%B8%80%E4%B8%A4%E4%B8%87%E4%B9%B0%E6%88%BF+%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%9D%A5%E4%BA%86%E5%8F%88%E8%B5%B0) | 780.8 万 |
-| 3 | [蔡天凤丈夫和继父听到裁决失声痛哭](https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD) | 771.4 万 |
-| 4 | [从“世界工厂”到“方案提供者”](https://www.baidu.com/s?wd=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D) | 761.9 万 |
-| 5 | [50岁公安局长因公殉职 捐献器官救人](https://www.baidu.com/s?wd=50%E5%B2%81%E5%85%AC%E5%AE%89%E5%B1%80%E9%95%BF%E5%9B%A0%E5%85%AC%E6%AE%89%E8%81%8C+%E6%8D%90%E7%8C%AE%E5%99%A8%E5%AE%98%E6%95%91%E4%BA%BA) | 752.0 万 |
-| 6 | [明星火锅店贤合庄成失信被执行人](https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA) | 742.5 万 |
-| 7 | [双枪机器人出枪](https://www.baidu.com/s?wd=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA) | 732.8 万 |
-| 8 | [中小学幼儿园全面设置公安机关护学岗](https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97) | 723.7 万 |
-| 9 | [一到睡前就忍不住想吃东西怎么办](https://www.baidu.com/s?wd=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E) | 713.9 万 |
-| 10 | [未来10年 孩子要往这些方向培养](https://www.baidu.com/s?wd=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB) | 704.0 万 |
-| 11 | [《没那么简单》版税16年前就入账6060万](https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87) | 694.4 万 |
-| 12 | [金融监管部门要求提前退保系谣言](https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80) | 684.8 万 |
-| 13 | [美股纳指低开1.6% 英伟达跌超7%](https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E7%BA%B3%E6%8C%87%E4%BD%8E%E5%BC%801.6%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%B6%857%25) | 675.3 万 |
-| 14 | [老外吃中餐吃成了“老内”](https://www.baidu.com/s?wd=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D) | 666.7 万 |
-| 15 | [俄罗斯一处核中心发生严重意外](https://www.baidu.com/s?wd=%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E5%A4%84%E6%A0%B8%E4%B8%AD%E5%BF%83%E5%8F%91%E7%94%9F%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96) | 656.7 万 |
-| 16 | [鬼鬼吴映洁自曝拍戏0邀约](https://www.baidu.com/s?wd=%E9%AC%BC%E9%AC%BC%E5%90%B4%E6%98%A0%E6%B4%81%E8%87%AA%E6%9B%9D%E6%8B%8D%E6%88%8F0%E9%82%80%E7%BA%A6) | 646.5 万 |
-| 17 | [吴彦祖回应2年前晒贾玲合影没修图](https://www.baidu.com/s?wd=%E5%90%B4%E5%BD%A6%E7%A5%96%E5%9B%9E%E5%BA%942%E5%B9%B4%E5%89%8D%E6%99%92%E8%B4%BE%E7%8E%B2%E5%90%88%E5%BD%B1%E6%B2%A1%E4%BF%AE%E5%9B%BE) | 637.3 万 |
-| 18 | [AI写真风波 谢娜需要承担法律责任吗](https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97) | 628.5 万 |
-| 19 | [中国游客接连失联 泰警方发保护措施](https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD) | 617.7 万 |
-| 20 | [当年的“非主流”都长成了“好汉”](https://www.baidu.com/s?wd=%E5%BD%93%E5%B9%B4%E7%9A%84%E2%80%9C%E9%9D%9E%E4%B8%BB%E6%B5%81%E2%80%9D%E9%83%BD%E9%95%BF%E6%88%90%E4%BA%86%E2%80%9C%E5%A5%BD%E6%B1%89%E2%80%9D) | 608.5 万 |
+| 2 | [中小学幼儿园全面设置公安机关护学岗](https://www.baidu.com/s?wd=%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%A8%E9%9D%A2%E8%AE%BE%E7%BD%AE%E5%85%AC%E5%AE%89%E6%9C%BA%E5%85%B3%E6%8A%A4%E5%AD%A6%E5%B2%97) | 780.8 万 |
+| 3 | [蔡天凤丈夫和继父听到裁决失声痛哭](https://www.baidu.com/s?wd=%E8%94%A1%E5%A4%A9%E5%87%A4%E4%B8%88%E5%A4%AB%E5%92%8C%E7%BB%A7%E7%88%B6%E5%90%AC%E5%88%B0%E8%A3%81%E5%86%B3%E5%A4%B1%E5%A3%B0%E7%97%9B%E5%93%AD) | 771.3 万 |
+| 4 | [从“世界工厂”到“方案提供者”](https://www.baidu.com/s?wd=%E4%BB%8E%E2%80%9C%E4%B8%96%E7%95%8C%E5%B7%A5%E5%8E%82%E2%80%9D%E5%88%B0%E2%80%9C%E6%96%B9%E6%A1%88%E6%8F%90%E4%BE%9B%E8%80%85%E2%80%9D) | 761.8 万 |
+| 5 | [老外吃中餐吃成了“老内”](https://www.baidu.com/s?wd=%E8%80%81%E5%A4%96%E5%90%83%E4%B8%AD%E9%A4%90%E5%90%83%E6%88%90%E4%BA%86%E2%80%9C%E8%80%81%E5%86%85%E2%80%9D) | 752.2 万 |
+| 6 | [明星火锅店贤合庄成失信被执行人](https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E7%81%AB%E9%94%85%E5%BA%97%E8%B4%A4%E5%90%88%E5%BA%84%E6%88%90%E5%A4%B1%E4%BF%A1%E8%A2%AB%E6%89%A7%E8%A1%8C%E4%BA%BA) | 742.7 万 |
+| 7 | [双枪机器人出枪](https://www.baidu.com/s?wd=%E5%8F%8C%E6%9E%AA%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%87%BA%E6%9E%AA) | 733.2 万 |
+| 8 | [《没那么简单》版税16年前就入账6060万](https://www.baidu.com/s?wd=%E3%80%8A%E6%B2%A1%E9%82%A3%E4%B9%88%E7%AE%80%E5%8D%95%E3%80%8B%E7%89%88%E7%A8%8E16%E5%B9%B4%E5%89%8D%E5%B0%B1%E5%85%A5%E8%B4%A66060%E4%B8%87) | 723.3 万 |
+| 9 | [一到睡前就忍不住想吃东西怎么办](https://www.baidu.com/s?wd=%E4%B8%80%E5%88%B0%E7%9D%A1%E5%89%8D%E5%B0%B1%E5%BF%8D%E4%B8%8D%E4%BD%8F%E6%83%B3%E5%90%83%E4%B8%9C%E8%A5%BF%E6%80%8E%E4%B9%88%E5%8A%9E) | 713.8 万 |
+| 10 | [中国游客接连失联 泰警方发保护措施](https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E6%B8%B8%E5%AE%A2%E6%8E%A5%E8%BF%9E%E5%A4%B1%E8%81%94+%E6%B3%B0%E8%AD%A6%E6%96%B9%E5%8F%91%E4%BF%9D%E6%8A%A4%E6%8E%AA%E6%96%BD) | 704.8 万 |
+| 11 | [未来10年 孩子要往这些方向培养](https://www.baidu.com/s?wd=%E6%9C%AA%E6%9D%A510%E5%B9%B4+%E5%AD%A9%E5%AD%90%E8%A6%81%E5%BE%80%E8%BF%99%E4%BA%9B%E6%96%B9%E5%90%91%E5%9F%B9%E5%85%BB) | 695.1 万 |
+| 12 | [金融监管部门要求提前退保系谣言](https://www.baidu.com/s?wd=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E7%B3%BB%E8%B0%A3%E8%A8%80) | 685.9 万 |
+| 13 | [AI写真风波 谢娜需要承担法律责任吗](https://www.baidu.com/s?wd=AI%E5%86%99%E7%9C%9F%E9%A3%8E%E6%B3%A2+%E8%B0%A2%E5%A8%9C%E9%9C%80%E8%A6%81%E6%89%BF%E6%8B%85%E6%B3%95%E5%BE%8B%E8%B4%A3%E4%BB%BB%E5%90%97) | 676.2 万 |
+| 14 | [哈尔滨清雪现场堪比大片](https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E6%B8%85%E9%9B%AA%E7%8E%B0%E5%9C%BA%E5%A0%AA%E6%AF%94%E5%A4%A7%E7%89%87) | 666.6 万 |
+| 15 | [当年的“非主流”都长成了“好汉”](https://www.baidu.com/s?wd=%E5%BD%93%E5%B9%B4%E7%9A%84%E2%80%9C%E9%9D%9E%E4%B8%BB%E6%B5%81%E2%80%9D%E9%83%BD%E9%95%BF%E6%88%90%E4%BA%86%E2%80%9C%E5%A5%BD%E6%B1%89%E2%80%9D) | 656.0 万 |
+| 16 | [唐嫣演技](https://www.baidu.com/s?wd=%E5%94%90%E5%AB%A3%E6%BC%94%E6%8A%80) | 647.1 万 |
+| 17 | [老虎趴在栅栏前集体“吃瓜”](https://www.baidu.com/s?wd=%E8%80%81%E8%99%8E%E8%B6%B4%E5%9C%A8%E6%A0%85%E6%A0%8F%E5%89%8D%E9%9B%86%E4%BD%93%E2%80%9C%E5%90%83%E7%93%9C%E2%80%9D) | 637.3 万 |
+| 18 | [那威家属发布讣告](https://www.baidu.com/s?wd=%E9%82%A3%E5%A8%81%E5%AE%B6%E5%B1%9E%E5%8F%91%E5%B8%83%E8%AE%A3%E5%91%8A) | 627.9 万 |
+| 19 | [妈妈以后两眼一睁就是包饺子](https://www.baidu.com/s?wd=%E5%A6%88%E5%A6%88%E4%BB%A5%E5%90%8E%E4%B8%A4%E7%9C%BC%E4%B8%80%E7%9D%81%E5%B0%B1%E6%98%AF%E5%8C%85%E9%A5%BA%E5%AD%90) | 619.1 万 |
+| 20 | [特斯拉FSD在华推送](https://www.baidu.com/s?wd=%E7%89%B9%E6%96%AF%E6%8B%89FSD%E5%9C%A8%E5%8D%8E%E6%8E%A8%E9%80%81) | 609.1 万 |
 
 ## 🎵 抖音热榜
 
 | 名次 | 标题 | 热度 |
 | --- | --- | --- |
-| 1 | [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) | 1217.3 万 |
-| 2 | [美国11月非农就业数据远低于预期](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F) | 1132.3 万 |
-| 3 | [勇毅前行开新局](https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80) | 1110.3 万 |
-| 4 | [CBA广东82:78深圳](https://www.douyin.com/search/CBA%E5%B9%BF%E4%B8%9C82%3A78%E6%B7%B1%E5%9C%B3) | 1107.2 万 |
-| 5 | [金铲铲棱彩音乐盛典阵容攻略](https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5) | 1050.9 万 |
-| 6 | [蔡天凤案3人被判终身监禁](https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81) | 1045.0 万 |
-| 7 | [原神7.3版本前瞻](https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB) | 925.4 万 |
-| 8 | [当我2026年还坚持古早审美](https://www.douyin.com/search/%E5%BD%93%E6%88%912026%E5%B9%B4%E8%BF%98%E5%9D%9A%E6%8C%81%E5%8F%A4%E6%97%A9%E5%AE%A1%E7%BE%8E) | 923.3 万 |
-| 9 | [阿尔山冬日不冻河奇景](https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF) | 912.7 万 |
-| 10 | [紫荆花盛开乐器合奏挑战](https://www.douyin.com/search/%E7%B4%AB%E8%8D%86%E8%8A%B1%E7%9B%9B%E5%BC%80%E4%B9%90%E5%99%A8%E5%90%88%E5%A5%8F%E6%8C%91%E6%88%98) | 911.3 万 |
-| 11 | [最强厄尔尼诺预计持续至明年3月](https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E9%A2%84%E8%AE%A1%E6%8C%81%E7%BB%AD%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88) | 907.0 万 |
-| 12 | [王力宏温州演唱会](https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%B8%A9%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A) | 901.3 万 |
-| 13 | [金融监管部门要求“提前退保”系谣言](https://www.douyin.com/search/%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E2%80%9C%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80) | 897.8 万 |
-| 14 | [星布谷地正式上线](https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF) | 891.6 万 |
-| 15 | [冷脸萌世伊摇挑战](https://www.douyin.com/search/%E5%86%B7%E8%84%B8%E8%90%8C%E4%B8%96%E4%BC%8A%E6%91%87%E6%8C%91%E6%88%98) | 883.2 万 |
-| 16 | [赛考斯入驻抖音](https://www.douyin.com/search/%E8%B5%9B%E8%80%83%E6%96%AF%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3) | 875.1 万 |
-| 17 | [一人之下最新话黑管身份揭晓](https://www.douyin.com/search/%E4%B8%80%E4%BA%BA%E4%B9%8B%E4%B8%8B%E6%9C%80%E6%96%B0%E8%AF%9D%E9%BB%91%E7%AE%A1%E8%BA%AB%E4%BB%BD%E6%8F%AD%E6%99%93) | 873.9 万 |
-| 18 | [克莱升至NBA历史三分榜第三](https://www.douyin.com/search/%E5%85%8B%E8%8E%B1%E5%8D%87%E8%87%B3NBA%E5%8E%86%E5%8F%B2%E4%B8%89%E5%88%86%E6%A6%9C%E7%AC%AC%E4%B8%89) | 872.8 万 |
-| 19 | [星布谷地开服攻略](https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E5%BC%80%E6%9C%8D%E6%94%BB%E7%95%A5) | 839.2 万 |
-| 20 | [2026年热梗班报名啦](https://www.douyin.com/search/2026%E5%B9%B4%E7%83%AD%E6%A2%97%E7%8F%AD%E6%8A%A5%E5%90%8D%E5%95%A6) | 831.1 万 |
+| 1 | [特斯拉FSD面向中国大陆开放](https://www.douyin.com/search/%E7%89%B9%E6%96%AF%E6%8B%89FSD%E9%9D%A2%E5%90%91%E4%B8%AD%E5%9B%BD%E5%A4%A7%E9%99%86%E5%BC%80%E6%94%BE) | 1148.4 万 |
+| 2 | [美国11月非农就业数据远低于预期](https://www.douyin.com/search/%E7%BE%8E%E5%9B%BD11%E6%9C%88%E9%9D%9E%E5%86%9C%E5%B0%B1%E4%B8%9A%E6%95%B0%E6%8D%AE%E8%BF%9C%E4%BD%8E%E4%BA%8E%E9%A2%84%E6%9C%9F) | 1089.3 万 |
+| 3 | [勇毅前行开新局](https://www.douyin.com/search/%E5%8B%87%E6%AF%85%E5%89%8D%E8%A1%8C%E5%BC%80%E6%96%B0%E5%B1%80) | 1089.1 万 |
+| 4 | [俄罗斯一核中心突发“严重意外”](https://www.douyin.com/search/%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%80%E6%A0%B8%E4%B8%AD%E5%BF%83%E7%AA%81%E5%8F%91%E2%80%9C%E4%B8%A5%E9%87%8D%E6%84%8F%E5%A4%96%E2%80%9D) | 1080.8 万 |
+| 5 | [金铲铲棱彩音乐盛典阵容攻略](https://www.douyin.com/search/%E9%87%91%E9%93%B2%E9%93%B2%E6%A3%B1%E5%BD%A9%E9%9F%B3%E4%B9%90%E7%9B%9B%E5%85%B8%E9%98%B5%E5%AE%B9%E6%94%BB%E7%95%A5) | 1021.0 万 |
+| 6 | [蔡天凤案3人被判终身监禁](https://www.douyin.com/search/%E8%94%A1%E5%A4%A9%E5%87%A4%E6%A1%883%E4%BA%BA%E8%A2%AB%E5%88%A4%E7%BB%88%E8%BA%AB%E7%9B%91%E7%A6%81) | 1016.1 万 |
+| 7 | [星布谷地正式上线](https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF) | 885.7 万 |
+| 8 | [原神7.3版本前瞻](https://www.douyin.com/search/%E5%8E%9F%E7%A5%9E7.3%E7%89%88%E6%9C%AC%E5%89%8D%E7%9E%BB) | 879.6 万 |
+| 9 | [当我2026年还坚持古早审美](https://www.douyin.com/search/%E5%BD%93%E6%88%912026%E5%B9%B4%E8%BF%98%E5%9D%9A%E6%8C%81%E5%8F%A4%E6%97%A9%E5%AE%A1%E7%BE%8E) | 873.3 万 |
+| 10 | [阿尔山冬日不冻河奇景](https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF) | 855.8 万 |
+| 11 | [紫荆花盛开乐器合奏挑战](https://www.douyin.com/search/%E7%B4%AB%E8%8D%86%E8%8A%B1%E7%9B%9B%E5%BC%80%E4%B9%90%E5%99%A8%E5%90%88%E5%A5%8F%E6%8C%91%E6%88%98) | 845.0 万 |
+| 12 | [最强厄尔尼诺预计持续至明年3月](https://www.douyin.com/search/%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E9%A2%84%E8%AE%A1%E6%8C%81%E7%BB%AD%E8%87%B3%E6%98%8E%E5%B9%B43%E6%9C%88) | 843.0 万 |
+| 13 | [金融监管部门要求“提前退保”系谣言](https://www.douyin.com/search/%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E9%83%A8%E9%97%A8%E8%A6%81%E6%B1%82%E2%80%9C%E6%8F%90%E5%89%8D%E9%80%80%E4%BF%9D%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80) | 841.6 万 |
+| 14 | [德国外长瓦德富尔将访华](https://www.douyin.com/search/%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF%E7%93%A6%E5%BE%B7%E5%AF%8C%E5%B0%94%E5%B0%86%E8%AE%BF%E5%8D%8E) | 830.2 万 |
+| 15 | [石宇奇羽超联赛复出开门红](https://www.douyin.com/search/%E7%9F%B3%E5%AE%87%E5%A5%87%E7%BE%BD%E8%B6%85%E8%81%94%E8%B5%9B%E5%A4%8D%E5%87%BA%E5%BC%80%E9%97%A8%E7%BA%A2) | 824.8 万 |
+| 16 | [波兰总理图斯克将访华](https://www.douyin.com/search/%E6%B3%A2%E5%85%B0%E6%80%BB%E7%90%86%E5%9B%BE%E6%96%AF%E5%85%8B%E5%B0%86%E8%AE%BF%E5%8D%8E) | 782.6 万 |
+| 17 | [王力宏温州演唱会](https://www.douyin.com/search/%E7%8E%8B%E5%8A%9B%E5%AE%8F%E6%B8%A9%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A) | 778.1 万 |
+| 18 | [2026年热梗班报名啦](https://www.douyin.com/search/2026%E5%B9%B4%E7%83%AD%E6%A2%97%E7%8F%AD%E6%8A%A5%E5%90%8D%E5%95%A6) | 777.9 万 |
+| 19 | [百分大战打到CF胜利广场了](https://www.douyin.com/search/%E7%99%BE%E5%88%86%E5%A4%A7%E6%88%98%E6%89%93%E5%88%B0CF%E8%83%9C%E5%88%A9%E5%B9%BF%E5%9C%BA%E4%BA%86) | 777.0 万 |
+| 20 | [星布谷地开服攻略](https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E5%BC%80%E6%9C%8D%E6%94%BB%E7%95%A5) | 776.1 万 |
 
 ---
 
